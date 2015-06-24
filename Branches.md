@@ -7,4 +7,5 @@ For experimental changes, the best course of action is fork the project and make
 
 ### Other branches
 Other branches may come and go. This issue is used to discuss them:
+
 https://github.com/thibautjombart/adegenet/issues/64
