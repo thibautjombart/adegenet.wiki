@@ -1,0 +1,6 @@
+Welcome to the *adegenet* development page!
+===========================================
+
+This wiki is used for sharing information about the development of *adegenet*.
+
+
