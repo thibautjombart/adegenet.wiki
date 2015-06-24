@@ -5,6 +5,6 @@
 ### Experimental changes
 For experimental changes, the best course of action is fork the project and make a pull request when your patch is ready.
 
-### Other (unused) branches
-- [roxygen2](https://github.com/thibautjombart/adegenet/tree/roxygen2): was used for migrating the doc of the package to roxygen2 (was manual before); not fully integrated, migration is only partial at this stage. This is an old branch.
-- [gh-pages](https://github.com/thibautjombart/adegenet/tree/gh-pages): would be used for a website on github pages; not used at the moment
+### Other branches
+Other branches may come and go. This issue is used to discuss them:
+https://github.com/thibautjombart/adegenet/issues/64
