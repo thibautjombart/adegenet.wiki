@@ -1,3 +1,3 @@
 - send your questions to the *adegenet forum*: adegenet-forum@lists.r-forge.r-project.org
-- this is a moderate forum; go [here](http://lists.r-forge.r-project.org/cgi-bin/mailman/listinfo/adegenet-forum) to subscribe
+- this is a moderated forum; go [here](http://lists.r-forge.r-project.org/cgi-bin/mailman/listinfo/adegenet-forum) to subscribe
 - for bug reports, feature requests, contributions, use github's [issue system](https://github.com/thibautjombart/adegenet/issues)
