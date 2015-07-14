@@ -1,4 +1,4 @@
-These are the lastest tutorials (devel version):
+These are the lastest tutorials for *adegenet*:
 - [**basics**](https://github.com/thibautjombart/adegenet/raw/master/tutorials/tutorial-basics.pdf): data handling, basic population genetics, multivariate analysis, IBD, Monmonier
 - [**dapc**](https://github.com/thibautjombart/adegenet/raw/master/tutorials/tutorial-dapc.pdf): introduction to the Discriminant Analysis of Principal Components
 - [**spca**](https://github.com/thibautjombart/adegenet/raw/master/tutorials/tutorial-spca.pdf): introduction to the spatial Principal Component Analysis
