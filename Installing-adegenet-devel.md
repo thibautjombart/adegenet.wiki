@@ -23,5 +23,10 @@ library(devtools)
 find_rtools()
 [1] TRUE
 ``` 
+Then, you should be able to install *adegenet* as shown above, i.e.:
+```r
+install_github("thibautjombart/adegenet")
+library("adegenet")
+```
 
 
