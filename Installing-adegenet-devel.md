@@ -1,3 +1,5 @@
+## Basic procedure
+
 You will need the package *devtools* to be able to install the devel version of *adegenet*.
 To install *devtools*:
 ```r
@@ -11,6 +13,7 @@ install_github("thibautjombart/adegenet")
 library("adegenet")
 ```
 
+## On windows
 Note that on Windows, you will need *Rtools* installed for *devtools* to work. *Rtools* is not a R package, but a set of tools for building/compiling R packages. You can download it from:
 https://cran.r-project.org/bin/windows/Rtools/
 
