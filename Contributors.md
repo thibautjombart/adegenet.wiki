@@ -6,5 +6,6 @@ The *adegenet* development team is:
 * [Caitlin Collins](https://sites.google.com/site/caitlincollinswebpage/home)
 * [Marie Pauline Beugin](https://lbbe.univ-lyon1.fr/-Beugin-Marie-Pauline-.html?lang=fr)
 * [Brian Knaus](https://github.com/knausb)
+* [Vladimir Mikryukov](https://github.com/vmikk)
 
 See the detail of contributions [here](https://github.com/thibautjombart/adegenet/graphs/contributors).
